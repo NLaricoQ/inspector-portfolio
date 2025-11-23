@@ -9,8 +9,16 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        background: "var(--background)",
-        foreground: "var(--foreground)",
+        industrial: {
+          900: '#0F172A', // Fondo (Azul Noche)
+          800: '#1E293B', // Tarjetas
+          700: '#334155', // Bordes metálicos
+          500: '#3B82F6', // Azul eléctrico
+          100: '#F1F5F9', // Texto claro
+        },
+        safety: {
+          DEFAULT: '#F97316', // Naranja Seguridad
+        }
       },
     },
   },
